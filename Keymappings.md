@@ -6,6 +6,7 @@ These are some of the shortcut keys mentioned here for normal mode.
 
 | **Shortcut** | **Description**                              |
 |:------------:|----------------------------------------------|
+|     `dd`     | Cut current line                             |
 |      `f`     | Folds current block of code into single line |
 |    `space`   | Unfolds current block of code                |
 |  `ctrl + f`  | Folds all block into their specific blocks   |
@@ -16,6 +17,20 @@ These are some of the shortcut keys mentioned here for normal mode.
 |   `alt + q`  | Close all files                              |
 |  `ctrl + t`  | Open terminal like vscode                    |
 |  `shift + r` | rename all references of selected document   |
+
+These are some shortcuts that work on the file explorer tab.
+
+|      **Shortcut**     | **Description**         |
+|:---------------------:|-------------------------|
+| `enter` or `ctrl + o` | Open the file           |
+|        `right`        | Open the folder         |
+|         `left`        | Close the folder        |
+|          `q`          | Close the file explorer |
+|       `ctrl + n`      | Create new file         |
+|       `ctrl + x`      | Cut file                |
+|       `ctrl + c`      | Copy file               |
+|       `ctrl + v`      | Paste file              |
+|       `ctrl + d`      | Delete file             |
 
 ### Insert Mode
 These are some of the shortcut keys mentioned here for insert mode. 
@@ -34,3 +49,12 @@ These are some of the shortcut keys mentioned here for insert mode.
 |   `ctrl + d`  | Duplicate current line                                |
 |   `ctrl + s`  | Save                                                  |
 |   `ctrl + q`  | Save and exit                                         |
+
+These shortcut keys work when auto completions will start displaying from language servers.
+
+| **Shortcut** | **Description**                 |
+|:------------:|---------------------------------|
+|  `alt + up`  | Scroll autocompletion upwards   |
+| `alt + down` | Scroll autocompletion downwards |
+|   `alt + c`  | Abort autocompletions           |
+|    `enter`   | Select autocompletion option    |
