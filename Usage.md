@@ -16,6 +16,8 @@ There are mainly five modes in code-editor *(neovim)* that we are going to see.
 
 ![neovim-normal-mode](https://github.com/OurCodeBase/code-editor/wiki/images/neovim-normal-mode.png)
 
+You need to mandatorily use a colon `:` before every command you execute. For example you can try a basic command to execute `:echo "hello"`.
+
 You can read key mappings *(shortcut keys)* of this mode below.
 
 ### Insert Mode
