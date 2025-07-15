@@ -1,4 +1,10 @@
-## Keymappings
+# Keyboard shortcuts for code-editor
+
+## Customizations
+You can edit the file `~/.code-editor/src/lua/user/keymaps.lua`, if you really need to change some key mappings.
+Make sure to test that key mappings do not conflict with each other.
+
+## Default keyboard shortcuts
 These are the instructions and shortcut keys in various modes.
 
 ### Normal Mode
@@ -66,9 +72,12 @@ These shortcut keys work when auto completions will start displaying from langua
 ### Visual Mode
 These are some of the shortcut keys mentioned here for visual mode after selecting or highlighting text.
 
-| **Shortcut** | **Description**         |
-|:------------:|-------------------------|
-|      `d`     | Delete selected text    |
-|      `y`     | Copy selected text      |
-|      `>`     | Indent selected lines   |
-|      `<`     | Unindent selected lines | 
+|    **Shortcut**    | **Description**         |
+|:------------------:|-------------------------|
+| `d` or `backspace` | Delete selected text    |
+|         `y`        | Copy selected text      |
+|         `>`        | Indent selected lines   |
+|         `<`        | Unindent selected lines |
+
+### Visual Block Mode
+These are some *instructions* mentioned here for visual block mode because visual block mode has no keyboard shortcuts but instructions only.
