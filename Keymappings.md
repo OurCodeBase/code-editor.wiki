@@ -9,8 +9,8 @@ These are some of the shortcut keys mentioned here for normal mode.
 |      `.`     | Repeat last command or shortcut key          |
 |      `~`     | Change case of character under cursor        |
 |     `dd`     | Cut current line                             |
-|  `shift + >` | Add indent (shift right) to current line     |
-|  `shift + <` | Remove indent (shift left) from current line |
+|     `>>`     | Add indent (shift right) to current line     |
+|     `<<`     | Remove indent (shift left) from current line |
 |      `f`     | Folds current block of code into single line |
 |    `space`   | Unfolds current block of code                |
 |  `ctrl + f`  | Folds all block into their specific blocks   |
@@ -62,3 +62,13 @@ These shortcut keys work when auto completions will start displaying from langua
 | `alt + down` | Scroll autocompletion downwards |
 |   `alt + c`  | Abort autocompletions           |
 |    `enter`   | Select autocompletion option    |
+
+### Visual Mode
+These are some of the shortcut keys mentioned here for visual mode after selecting or highlighting text.
+
+| **Shortcut** | **Description**         |
+|:------------:|-------------------------|
+|      `d`     | Delete selected text    |
+|      `y`     | Copy selected text      |
+|      `>`     | Indent selected lines   |
+|      `<`     | Unindent selected lines | 
