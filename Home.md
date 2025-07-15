@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Code Editor
@@ -17,7 +16,7 @@ code-editor is based on `neovim` and it's language server protocol is installed 
 
 ### Install dependencies
 
-If your device is non-rooted then use `sudo` infront of every command mentioned below. *`eg: apt install git nodejs neovim -y`*
+If your shell is non-rooted then use `sudo` infront of every command mentioned below.
 
 |     **Platform**     | **Supported Package** | **Rooted** |         **Command**         |
 |:--------------------:|:---------------------:|:----------:|:---------------------------:|
@@ -45,3 +44,14 @@ Create a soft link of essential files for the code-editor.
 ```bash
 ln -sf ~/.code-editor/src ~/.config/nvim
 ```
+
+Run for the initial time.
+```bash
+vi
+```
+
+So your initial run will look like this -
+
+![neovim-on-initial-open](https://github.com/OurCodeBase/code-editor/wiki/images/neovim-on-initial-open.png)
+
+Keep this in process until every plugin is not installed.
