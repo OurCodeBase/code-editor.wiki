@@ -6,7 +6,11 @@ These are some of the shortcut keys mentioned here for normal mode.
 
 | **Shortcut** | **Description**                              |
 |:------------:|----------------------------------------------|
+|      `.`     | Repeat last command or shortcut key          |
+|      `~`     | Change case of character under cursor        |
 |     `dd`     | Cut current line                             |
+|  `shift + >` | Add indent (shift right) to current line     |
+|  `shift + <` | Remove indent (shift left) from current line |
 |      `f`     | Folds current block of code into single line |
 |    `space`   | Unfolds current block of code                |
 |  `ctrl + f`  | Folds all block into their specific blocks   |
