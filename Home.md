@@ -1,9 +1,18 @@
 # Demo
 We are going to see a demo of how code-editor improve your productivity.
 
+<details>
+<summary>Click here to see the preview of code-editor.</summary>
+<br>
+
 ![initial-demo](https://github.com/OurCodeBase/code-editor/wiki/gifs/initial-demo.gif)
 
-We just opened the `index.html` file using `vi index.html` command, enters in `insert` mode pressing the `i` key, edited the html file and saved it using `ctrl + s`.
+</details>
+
+What have we done?
+- We just opened the `index.html` file using `vi index.html` command.
+- Enters in `insert` mode pressing the `i` key.
+- Edited the html file and saved it using `ctrl + s`.
 
 # Usage
 In this documentation we'll learn how to use code-editor *(neovim)* in brief.
