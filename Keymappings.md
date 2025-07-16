@@ -81,3 +81,26 @@ These are some of the shortcut keys mentioned here for visual mode after selecti
 
 ### Visual Block Mode
 These are some *instructions* mentioned here for visual block mode because visual block mode has no keyboard shortcuts but instructions only.
+
+#### Multiline Editing with Visual Block Mode
+Visual Block mode is a game-changer when you need to make the same changes to multiple lines at once. Here's how to add or remove text in a block:
+
+- **Enter Visual Block Mode:** Position the cursor at the beginning of the first line you want to modify. Press `ctrl-v`.
+- **Select the Block:** Use the `down` and `up` arrow keys to extend the selection vertically to include all the lines you want to modify. The width of the selection will be determined by how far you move the cursor horizontally from the starting position.
+
+<details>
+<summary>Click here to see multiline text adding <b>(at the beginning)</b></summary>
+<br>
+
+- Press `I` or `shift + i`. This enters Insert mode, but with a special behavior: the text you type will be inserted at the beginning of each selected line.
+- Type the text you want to add.
+- Press `Esc`, code-editor will automatically apply the text to the beginning of all the selected lines.
+
+</details>
+
+### Terminal Mode
+These are some of the shortcut keys mentioned here for terminal mode.
+
+| **Shortcut** | **Description**            |
+|:------------:|----------------------------|
+|  `ctrl + d`  | Remove the terminal window |
