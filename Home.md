@@ -36,7 +36,7 @@ There are mainly five modes in code-editor *(neovim)* that we are going to see.
 
 </details>
 
-### Normal or Command
+### Normal
 When you open code-editor *(neovim)* using the `vi` command it's the `default` opened mode.
 - **How to Enter:** If you're ever unsure what mode you're in, just press the `esc` key a couple of times, this way you go back to this mode.
 - **What it Does:** This mode is for commands (not for the terminal but for code-editor).
