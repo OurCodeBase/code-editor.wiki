@@ -94,7 +94,27 @@ Visual Block mode is a game-changer when you need to make the same changes to mu
 
 - Press `I` or `shift + i`. This enters Insert mode, but with a special behavior: the text you type will be inserted at the beginning of each selected line.
 - Type the text you want to add.
-- Press `Esc`, code-editor will automatically apply the text to the beginning of all the selected lines.
+- Press `esc`, code-editor will automatically apply the text to the beginning of all the selected lines.
+
+</details>
+
+<details>
+<summary>Click here to see multiline text adding <b>(at the end)</b></summary>
+<br>
+
+- Press `A` or `shift + a`. This enters Insert mode, but the text you type will be appended at the end of each selected line.
+- Type the text you want to add.
+- Press `esc`, code-editor will automatically append the text to the end of all the selected lines.
+
+</details>
+
+<details>
+<summary>Click here to see multiline text removing</b></summary>
+<br>
+
+- Position the cursor at the beginning of the first character you want to remove.
+- Use the down and up arrow keys to extend the selection vertically to include all the lines you want to modify. Use the left and right arrow keys to select the characters you want to remove horizontally.
+- Press `d`. The selected block of text will be removed from all the selected lines.
 
 </details>
 
