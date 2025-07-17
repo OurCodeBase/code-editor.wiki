@@ -2,7 +2,7 @@
 We are going to see a demo of how code-editor improve your productivity.
 
 <details>
-<summary>Click here to see the preview of code-editor.</summary>
+<summary><b>Click here to see the preview of code-editor.</b></summary>
 <br>
 
 ![initial-demo](https://github.com/OurCodeBase/code-editor/wiki/gifs/initial-demo.gif)
@@ -23,7 +23,7 @@ code-editor *(neovim)* works a bit differently from most code editors. Instead o
 There are mainly five modes in code-editor *(neovim)* that we are going to see.
 
 <details>
-<summary>Click here to see the preview of each.</summary>
+<summary><b>Click here to see the preview of each.</b></summary>
 <br>
 
 |       Mode       |                                                **Preview**                                                |
@@ -54,12 +54,14 @@ Where you focus most of your time and efforts.
 - **How to Exit:** Press the `esc` key to return to normal mode.
 
 ### Viusal Block Mode
+Where you interact with multiline editing.
 - **How to Enter:** Press `ctrl+v` while in normal mode.
 - **What it Does:** Visual Block mode is like visual mode, but it allows you to select text in a rectangular block. This is incredibly useful for editing columns of text, like in tables or code with consistent indentation.
 - **How it Works:** Once in visual block mode, use the arrow keys to define the rectangular block you want to select. The cursor's starting position will be one corner of the rectangle.
 - **How to Exit:** Press the `esc` key to return to normal mode.
 
 ### Terminal Mode
+Where you interact with your linux shell.
 - **How to Enter:** Press `ctrl+t` while in normal mode. This opens a terminal window just like other code editors.
 - **What it Does:** Terminal mode gives you a fully functional command-line terminal directly within code-editor *(neovim)*. You can run shell commands, execute programs, and do anything you would normally do in a terminal.
-- **How to Exit:** Press the `esc` key to return to normal mode and `ctrl+q` to close the window.
+- **How to Exit:** Press the `esc` key to return to normal mode and `ctrl+d` to close the window.
