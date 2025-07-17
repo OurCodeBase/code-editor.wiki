@@ -27,3 +27,35 @@ code-editor *(neovim)* use [mason](https://github.com/mason-org/mason.nvim) lang
 Or you can check the whole list using the `:Mason` command. You will see this window where you can see installed extensions and you can explore more.
 
 ![normal-mason-pm](https://github.com/OurCodeBase/code-editor/wiki/images/neovim-mason-pm.png)
+
+Press `q` while on this window to close it.
+
+<details>
+<summary><b>Click here to see an example of how to setup auto completions in python.</b></summary>
+<br>
+
+- Install `python` package on your system.
+```bash
+apt install python -y
+```
+
+- After the `python` installation, simply install `jedi_language_server` *(a language server)* for python.
+  - Open code-editor *(neovim)* using the `vi` command as a regular you do.
+  - Simply use the command in normal mode `LspInstall jedi_language_server` or `MasonInstall jedi_language_server`.
+
+</details>
+
+<details>
+<summary><b>Click here to see an example of how to setup auto completions in golang.</b></summary>
+<br>
+
+- Install `golang` package on your system.
+```bash
+apt install golang -y
+```
+
+- After the `golang` installation, simply install `gopls` *(a language server)* for golang.
+  - Open code-editor *(neovim)* using the `vi` command as a regular you do.
+  - Simply use the command in normal mode `LspInstall gopls` or `MasonInstall gopls`.
+
+</details>
