@@ -25,3 +25,5 @@ These are the extensions you have to install on your own for auto completions.
 code-editor *(neovim)* use [mason](https://github.com/mason-org/mason.nvim) language server manager. So you can find `language servers`, `linters`, `formatters` and `debug adapters` in their [registry](https://mason-registry.dev/registry/list).
 
 Or you can check the whole list using the `:Mason` command. You will see this window where you can see installed extensions and you can explore more.
+
+![normal-mason-pm](https://github.com/OurCodeBase/code-editor/wiki/images/neovim-mason-pm.png)
